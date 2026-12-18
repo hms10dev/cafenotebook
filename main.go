@@ -12,8 +12,9 @@ func main() {
 }
 
 func shouldGo(preferredDrink string, isMatchaGood, isCoffeeGood bool) bool {
-	if preferredDrink == "Matcha" { return isMatchaGood
-	} else if preferredDrink == "Coffee" { return isCoffeeGood
+	switch preferredDrink {
+	case "Matcha": return isMatchaGood
+	case "Coffee": return isCoffeeGood
 	}
 	return false
 	
